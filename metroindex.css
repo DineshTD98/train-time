@@ -1,0 +1,144 @@
+*
+{
+    background-color: rgb(204, 204, 213);
+   
+}
+.header
+{
+   display: flex; gap: 100px;
+   margin-left: 50px;
+   text-align: center;
+   margin-top: 50px;
+   font-weight: bold;
+}
+.header img
+{
+    
+    padding: 10px;
+    border-radius: 30px;
+}
+hr
+{
+    background-color: rgb(150, 18, 18);
+    height:3px;
+}
+.iconsection
+{
+    text-align: center;
+    font-size: 50px;
+    word-spacing: 20px;
+   
+}
+.fa-facebook
+{
+    color: rgb(20, 44, 196);
+   
+}
+.fa-whatsapp
+{
+    color: rgb(11, 208, 44);
+   
+}
+.fa-instagram
+{
+    color: rgb(224, 11, 11);
+   
+}
+.fa-youtube
+{
+    color: rgb(239, 62, 62);
+   
+}
+.fa-twitter
+{
+    color:gray;
+   
+}
+
+.olsection
+{
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 40px;
+    color: #0c0908;
+   margin-right: 20px;
+    
+}
+.olsection ol
+{
+    list-style-type:disc;
+    font-size:24px;
+    margin-top: 5px;
+}
+.olsection ol :hover
+{
+    background-color:rgb(203, 121, 119);
+    color: blue;
+}
+.olsection a
+{
+    text-decoration: none;
+    color: #0c0908;
+}
+.navimages 
+{
+    text-align: center;
+    font-size: 20px;
+}
+.navimages a
+{
+    text-decoration: none;
+    font-size: 30px;
+    border:2px black solid;
+    border-radius: 20px;
+    background-color: rgb(146, 198, 108);
+}
+.navimages a:hover 
+{
+    background-color: rgba(175, 157, 157, 0.654);
+    color: rgb(222, 106, 106);
+}
+.mainsection
+{
+    display:flex;gap: 20px;
+
+}
+.mainsection p
+{
+    margin-top: 80px;
+    text-align: justify;
+
+}
+.para
+{
+   text-indent: 50px;
+   font-size:20px ;
+
+}
+.table_1
+{
+   border: 2px solid black;
+   width: 1300px;
+   height:700px;
+   font-size: 20px;
+   background-color: rgb(7, 6, 5);
+   text-align:center;
+}
+h2
+{ 
+  text-align: center;
+  margin-top: 50px;
+}
+.footer dl
+{
+    font-size: larger;
+}
+.footer1
+{
+    text-align: center;
+    display: flex;gap:30px;
+    font-size: 30px;
+    text-wrap: wrap;
+
+}
+
